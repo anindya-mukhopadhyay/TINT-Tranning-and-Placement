@@ -1,0 +1,105 @@
+/* CampusOS Enterprise Design Tokens (CRUPT Inspired Visual Language) */
+:root {
+  /* Brand / Primary Palettes */
+  --color-primary: #2563EB;
+  --color-primary-hover: #1D4ED8;
+  --color-primary-active: #1E40AF;
+  --color-primary-light: #EFF6FF;
+  --color-primary-subtle: #DBEAFE;
+  
+  --color-dark-blue: #173B68;
+  --color-dark-blue-deep: #0F2746;
+  --color-dark-blue-light: #234E85;
+
+  /* Neutrals & Surfaces */
+  --color-bg: #F3F6FC;
+  --color-surface: #FFFFFF;
+  --color-surface-subtle: #F8FAFC;
+  --color-surface-hover: #F1F5F9;
+  --color-surface-card: #FFFFFF;
+
+  /* Borders */
+  --color-border: #E5EAF2;
+  --color-border-subtle: #EEF2F8;
+  --color-border-strong: #CBD5E1;
+
+  /* Typography Colors */
+  --color-text-primary: #1E293B;
+  --color-text-secondary: #64748B;
+  --color-text-muted: #94A3B8;
+  --color-text-inverse: #FFFFFF;
+
+  /* State / Feedback Colors */
+  --color-success: #16A34A;
+  --color-success-light: #DCFCE7;
+  --color-success-text: #15803D;
+
+  --color-warning: #D97706;
+  --color-warning-light: #FEF3C7;
+  --color-warning-text: #B45309;
+
+  --color-danger: #DC2626;
+  --color-danger-light: #FEE2E2;
+  --color-danger-text: #B91C1C;
+
+  --color-info: #0284C7;
+  --color-info-light: #E0F2FE;
+  --color-info-text: #0369A1;
+
+  --color-purple: #7C3AED;
+  --color-purple-light: #F3E8FF;
+
+  /* Layout Dimensions */
+  --sidebar-width: 250px;
+  --sidebar-collapsed-width: 72px;
+  --topbar-height: 60px;
+  --content-max-width: 1440px;
+
+  /* Shadows */
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.04);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.03);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.07), 0 2px 4px -2px rgba(0, 0, 0, 0.04);
+  --shadow-lg: 0 10px 15px -3px rgba(0, 0, 0, 0.08), 0 4px 6px -4px rgba(0, 0, 0, 0.03);
+  --shadow-dropdown: 0 10px 25px -5px rgba(15, 23, 42, 0.12), 0 8px 10px -6px rgba(15, 23, 42, 0.06);
+
+  /* Border Radii */
+  --radius-xs: 3px;
+  --radius-sm: 5px;
+  --radius-md: 7px;
+  --radius-lg: 10px;
+  --radius-xl: 14px;
+  --radius-full: 9999px;
+
+  /* Fonts */
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+
+  /* Transitions */
+  --transition-fast: 150ms cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-normal: 220ms cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* Dark Mode Tokens */
+[data-theme='dark'] {
+  --color-bg: #0F172A;
+  --color-surface: #1E293B;
+  --color-surface-subtle: #182234;
+  --color-surface-hover: #26334D;
+  --color-surface-card: #1E293B;
+
+  --color-border: #2D3A4F;
+  --color-border-subtle: #243044;
+  --color-border-strong: #475569;
+
+  --color-text-primary: #F1F5F9;
+  --color-text-secondary: #94A3B8;
+  --color-text-muted: #64748B;
+  --color-text-inverse: #0F172A;
+
+  --color-primary-light: #1E3A8A;
+  --color-primary-subtle: #172554;
+  
+  --shadow-xs: 0 1px 2px rgba(0, 0, 0, 0.4);
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.5);
+  --shadow-md: 0 4px 6px -1px rgba(0, 0, 0, 0.6);
+}
